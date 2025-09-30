@@ -1,0 +1,1 @@
+# Simulacao_sistema_bancario_LPI_2025.2
