@@ -1,3 +1,0 @@
-/home/igor1/2025.2/LP_I/Unidade_I/Avaliacao/Simulacao_sistema_bancario_LPI_2025.2/build/CMakeFiles/prog.dir
-/home/igor1/2025.2/LP_I/Unidade_I/Avaliacao/Simulacao_sistema_bancario_LPI_2025.2/build/CMakeFiles/edit_cache.dir
-/home/igor1/2025.2/LP_I/Unidade_I/Avaliacao/Simulacao_sistema_bancario_LPI_2025.2/build/CMakeFiles/rebuild_cache.dir
